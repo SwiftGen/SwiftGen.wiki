@@ -1,6 +1,6 @@
 # Instructions for Homebrew update
 
-See [This page in Homebrew](https://github.com/Homebrew/homebrew/blob/master/share/doc/homebrew/How-To-Open-a-Homebrew-Pull-Request-(and-get-it-merged).md)
+Everything is detailed in [this page in Homebrew](https://github.com/Homebrew/homebrew/blob/master/share/doc/homebrew/How-To-Open-a-Homebrew-Pull-Request-(and-get-it-merged).md)
 
 ## Update Homebrew
 
@@ -21,3 +21,10 @@ See [Homebrew instructions here](https://github.com/Homebrew/homebrew/blob/maste
 * Run `brew audit --strict swiftgen`
 * Run `brew install --debug --verbose swiftgen`
 * Run `brew test swiftgen`
+
+## Push
+
+* `git add …/swiftgen.rb`
+* `git commit -m "swiftgen x.y.z"
+* `git push -u AliSoftware swiftgen-x.y.z`
+* Open PR
