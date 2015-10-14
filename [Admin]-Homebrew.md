@@ -9,14 +9,14 @@ Everything is detailed in [this page in Homebrew](https://github.com/Homebrew/ho
 
 ## Update the Formula
 
+_See also [Homebrew's Formula Cookbook](https://github.com/Homebrew/homebrew/blob/master/share/doc/homebrew/Formula-Cookbook.md#test-the-formula)_
+
 * Tag the SwiftGen repo with version `x.y.z`
 * Run `curl -L https://github.com/AliSoftware/SwiftGen/archive/x.y.z.tar.gz | shasum -a 256` to get the SHA256 checksum
 * `HOMEBREW_EDITOR=subl brew edit swiftgen`
 * Update `url` and `sha256` entries in `/usr/local/Library/Formula/swiftgen.rb`
 
 ## Check the installation
-
-See [Homebrew instructions here](https://github.com/Homebrew/homebrew/blob/master/share/doc/homebrew/Formula-Cookbook.md#test-the-formula)
 
 * Run `brew audit --strict swiftgen`
 * Run `brew install --debug --verbose swiftgen`
