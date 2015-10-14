@@ -11,7 +11,7 @@ See [This page in Homebrew](https://github.com/Homebrew/homebrew/blob/master/sha
 
 * Tag the SwiftGen repo with version `x.y.z`
 * Run `curl -L https://github.com/AliSoftware/SwiftGen/archive/x.y.z.tar.gz | shasum -a 256` to get the SHA256 checksum
-* Update `url` and `sha256 entries in `/usr/local/Library/Formula/swiftgen.rb`
+* Update `url` and `sha256` entries in `/usr/local/Library/Formula/swiftgen.rb`
 
 ## Check the installation
 
