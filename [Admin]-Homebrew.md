@@ -18,5 +18,5 @@ See [This page in Homebrew](https://github.com/Homebrew/homebrew/blob/master/sha
 See [Homebrew instructions here](https://github.com/Homebrew/homebrew/blob/master/share/doc/homebrew/Formula-Cookbook.md#test-the-formula)
 
 * Run `brew audit --strict swiftgen`
-* Run `brew install swiftgen`
+* Run `brew install --debug --verbose swiftgen`
 * Run `brew test swiftgen`
