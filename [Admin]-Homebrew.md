@@ -1,0 +1,22 @@
+# Instructions for Homebrew update
+
+See [This page in Homebrew](https://github.com/Homebrew/homebrew/blob/master/share/doc/homebrew/How-To-Open-a-Homebrew-Pull-Request-(and-get-it-merged).md)
+
+## Update Homebrew
+
+* `git pull` the Homebrew repo in `/usr/local` to ensure we are up-to-date
+* `git checkout -b swiftgen-x.y.z origin/master`
+
+## Update the Formula
+
+* Tag the SwiftGen repo with version `x.y.z`
+* Run `curl -L https://github.com/AliSoftware/SwiftGen/archive/x.y.z.tar.gz | shasum -a 256` to get the SHA256 checksum
+* Update `url` and `sha256 entries in `/usr/local/Library/Formula/swiftgen.rb`
+
+## Check the installation
+
+See [Homebrew instructions here](https://github.com/Homebrew/homebrew/blob/master/share/doc/homebrew/Formula-Cookbook.md#test-the-formula)
+
+* Run `brew audit swiftgen`
+* Run `brew install swiftgen`
+* Run `brew test swiftgen`
