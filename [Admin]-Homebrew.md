@@ -18,9 +18,9 @@ _See also [Homebrew's Formula Cookbook](https://github.com/Homebrew/homebrew/blo
 
 ## Check the installation
 
-* Run `brew audit --strict swiftgen`
-* Run `brew install --debug --verbose swiftgen`
-* Run `brew test swiftgen`
+* `brew audit --strict swiftgen`
+* `brew install --debug --verbose swiftgen`
+* `brew test swiftgen`
 
 ## Push
 
