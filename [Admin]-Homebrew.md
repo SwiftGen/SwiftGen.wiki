@@ -27,4 +27,4 @@ _See also [Homebrew's Formula Cookbook](https://github.com/Homebrew/homebrew/blo
 * `git add …/swiftgen.rb`
 * `git commit -m "swiftgen x.y.z"`
 * `git push -u AliSoftware swiftgen-x.y.z`
-* Open PR
+* [Open a PR](https://github.com/AliSoftware/homebrew)
