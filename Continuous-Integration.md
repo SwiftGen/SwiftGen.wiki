@@ -8,7 +8,7 @@ Here is an example workflow using the *images* features of SwiftGen:
 * The developer commits his changes and pushes them to the remote server
 * The continuous integration tool runs the same `swiftgen` command. If the generated file changed, it means the developer forgot to update it after changing the *Images.xcassets* file: **return a failure**
 
-With a sample configuration:
+With a sample CircleCI configuration:
 
 ```yaml
 dependencies:
