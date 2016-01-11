@@ -1,6 +1,11 @@
 # Instructions for Homebrew update
 
-Everything is detailed in [this page in Homebrew](https://github.com/Homebrew/homebrew/blob/master/share/doc/homebrew/How-To-Open-a-Homebrew-Pull-Request-(and-get-it-merged).md)
+## Update the version of SwiftGen
+
+* Make sure the `CHANGELOG` is up-to-date
+* Update `GenumKit.podspec` to specify the latest version number
+
+Then the process to push a new version to Homebrew is detailed in [this page in Homebrew](https://github.com/Homebrew/homebrew/blob/master/share/doc/homebrew/How-To-Open-a-Homebrew-Pull-Request-(and-get-it-merged).md), but summary follows:
 
 ## Update Homebrew
 
