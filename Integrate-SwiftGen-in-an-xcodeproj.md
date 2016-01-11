@@ -15,8 +15,8 @@ Then name the script phase anyway you like, and copy/paste your script, which mi
 
 ```
 if which swiftgen >/dev/null; then
-  swiftgen storyboards "$(PROJECTDIR)" --output "$(PROJECTDIR)/Constants/Storyboards.swift"
-  swiftgen images "$(PROJECTDIR)" --output "$(PROJECTDIR)/Constants/Images.swift"
+  swiftgen storyboards "$PROJECT_DIR" --output "$PROJECT_DIR/Constants/Storyboards.swift"
+  swiftgen images "$PROJECT_DIR" --output "$PROJECT_DIR/Constants/Images.swift"
 else
   echo "SwiftGen not installed, download it from https://github.com/AliSoftware/SwiftGen"
 fi
