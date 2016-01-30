@@ -4,6 +4,7 @@
 
 * Make sure the `CHANGELOG` is up-to-date
 * Update `GenumKit.podspec` to specify the latest version number
+* Run `pod update` on the project so it updated the `GenumKit.framework`'s version with the one specified in the `GenumKit.podspec` file
 
 Then the process to push a new version to Homebrew is detailed in [this page in Homebrew](https://github.com/Homebrew/homebrew/blob/master/share/doc/homebrew/How-To-Open-a-Homebrew-Pull-Request-(and-get-it-merged).md), but summary follows:
 
