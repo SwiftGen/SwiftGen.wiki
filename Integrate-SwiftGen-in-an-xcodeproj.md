@@ -31,7 +31,7 @@ When adding SwiftGen as a build phase in your project, sometimes builds can canc
 
 To avoid this, be sure to use `--output` to specify the output file to write (instead of a `> output-file.swift` redirection for example), as this option don't re-write the file to disk if the content is not modified.
 
-For example don't use:
+Typically don't use:
 ```sh
 swiftgen storyboards "$PROJECT_DIR" > "$PROJECT_DIR/Constants/Storyboards.swift"
 ```
