@@ -25,10 +25,18 @@ fi
 Of course that's just an example. Just put there the lines invoking swiftgen the same way you'd invoke it in your Terminal.
 In this script only `swiftgen storyboards` and `swiftgen images` are invoked but you can obviously add others and adjust the parameters and flags of those invocations to fit your needs.
 
-### Fixing looping and/or cancelled build issues
+### Fixing looping and/or cancelled build issues due to `IBDesignable`
 
 When adding SwiftGen as a build phase in your project, sometimes builds can cancel because Xcode doesn't like source code changes happening mid-build. It can also cause issues with `IBDesignable` views triggering looping builds when opening storyboards.
 
-If you are experiencing these issues, you can use the rather unknown feature of specifying which input files the script is using and if there are output files being modified by the script. This makes Xcode skip the build phase if the input files have remained unchanged since the last build. See the example below for how to set such a build phase up for string generation.
+To avoid this, be sure to use `--output` to specify the output file to write (instead of a `> output-file.swift` redirection for example), as this option don't re-write the file to disk if the content is not modified.
 
-![String gen build phase with input/output files](https://cloud.githubusercontent.com/assets/1496135/11437451/229b07da-94ee-11e5-9c12-cd7521367804.png)
+For example don't use:
+```sh
+swiftgen storyboards "$PROJECT_DIR" > "$PROJECT_DIR/Constants/Storyboards.swift"
+```
+
+But use:
+```sh
+swiftgen storyboards "$PROJECT_DIR" --output "$PROJECT_DIR/Constants/Storyboards.swift"
+```
