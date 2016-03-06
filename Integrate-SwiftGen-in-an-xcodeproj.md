@@ -29,7 +29,7 @@ In this script only `swiftgen storyboards` and `swiftgen images` are invoked but
 
 When adding SwiftGen as a build phase in your project, sometimes builds can cancel because Xcode doesn't like source code changes happening mid-build. It can also cause issues with `IBDesignable` views triggering looping builds when opening storyboards.
 
-To avoid this, be sure to use `--output` to specify the output file to write (instead of a `> output-file.swift` redirection for example), as this option don't re-write the file to disk if the content is not modified.
+To avoid this, be sure to use `--output` to specify the output file to write (instead of a `> output-file.swift` redirection for example), as this option doesn't re-write the file to disk if the content is not modified.
 
 Typically don't use:
 ```sh
