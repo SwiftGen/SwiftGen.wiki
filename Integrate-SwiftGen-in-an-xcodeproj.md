@@ -1,4 +1,4 @@
-To integrate SwiftGen directly in an Xcode project, and make it generate the files every time you build your project, you can simply add a "Run Script Phase" to your Xcode projet.
+To integrate SwiftGen directly in an Xcode project, and make it generate the files every time you build your project, you can simply add a "Run Script Phase" to your Xcode project.
 
 ## Adding SwiftGen as a Run Script Phase
 
