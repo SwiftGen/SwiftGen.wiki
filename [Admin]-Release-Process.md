@@ -7,7 +7,7 @@
 * Run `pod update` on the project so it updates the `GenumKit.framework`'s version with the one specified in the `GenumKit.podspec` file
 * Commit and push these changes
 
-## Start a release
+## Publish a new release
 
 Use `rake release:new` to release to GitHub, CocoaPods and Homebrew.
 
