@@ -11,6 +11,8 @@
 
 Use `rake release:new` to release to GitHub, CocoaPods and Homebrew.
 
+_You'll need a file called `.apitoken` at the root of the directory containing your GitHub API Token_
+
 This task will:
 
 * run `release:check_versions`, which checks that all versions in podspecs and CHANGELOG match
