@@ -5,7 +5,7 @@
 * Make sure the `CHANGELOG` is up-to-date
 * Update `GenumKit.podspec` and `SwiftGen.podspec` to specify the latest version number
 * Run `bundle exec pod update` on the project so it updates the `GenumKit.framework`'s version with the one specified in the `GenumKit.podspec` file
-* Commit and push these changes
+* Commit, tag and push these changes
 
 ## Publish a new release
 
