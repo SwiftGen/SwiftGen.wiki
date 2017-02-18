@@ -1,0 +1,33 @@
+## Deprecated context variables in SwiftGen 4.2 ##
+
+The following Stencil context variables have been renamed or replaced in SwiftGen 4.2.
+They will no longer be available after the next major release of SwiftGen 5.0.
+
+**If you wrote custom templates for SwiftGen, we advise you to migrate your template to use to these new context variables** instead of the old one so that they'll continue to work in 4.2 but also in the upcoming 5.0.
+
+### Colors ###
+
+- `enumName`: replaced by `param.enumName`, but the template should provide a default value.
+
+### Fonts ###
+
+- `enumName`: replaced by `param.enumName`, but the template should provide a default value.
+
+### Images ###
+
+- `enumName`: replaced by `param.enumName`, but the template should provide a default value.
+- `images`: replaced by `catalogs`.
+
+### Storyboards ###
+
+- `extraImports`: replaced by `modules`.
+- `sceneEnumName`: replaced by `param.sceneEnumName`, but the template should provide a default value.
+- `segueEnumName`: replaced by `param.segueEnumName`, but the template should provide a default value.
+
+### Strings ###
+
+- `enumName`: replaced by `param.enumName`, but the template should provide a default value.
+- `strings` and `structuredStrings`: `structuredStrings` will be renamed to `strings`.
+- for each `string`:
+	- `params` will become a simple array with just the types of each parameter (what used to be `params.types`).
+	- The other parameter arrays will disappear: `names`, `typednames`, `count`, `declarations` — they now can be reconstructed using template tags now that Stencil has become more powerful.
