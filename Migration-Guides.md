@@ -23,6 +23,7 @@ They will no longer be available after the next major release of SwiftGen 5.0.
 - `extraImports`: replaced by `modules`.
 - `sceneEnumName`: replaced by `param.sceneEnumName`, but the template should provide a default value.
 - `segueEnumName`: replaced by `param.segueEnumName`, but the template should provide a default value.
+- `isBaseViewController`: removed. You can replace it with a test for `baseType == "ViewController"`.
 
 ### Strings ###
 
