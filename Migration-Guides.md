@@ -16,7 +16,7 @@ They will no longer be available after the next major release of SwiftGen 5.0.
 ### Images ###
 
 - `enumName`: replaced by `param.enumName`, but the template should provide a default value.
-- `images`: replaced by `catalogs`.
+- `images`: replaced by `catalogs`, which is an array of structures for each asset catalog instead of a plain array of images.
 
 ### Storyboards ###
 
@@ -32,3 +32,4 @@ They will no longer be available after the next major release of SwiftGen 5.0.
 - for each `string`:
 	- `params` will become a simple array with just the types of each parameter (what used to be `params.types`).
 	- The other parameter arrays will disappear: `names`, `typednames`, `count`, `declarations` — they now can be reconstructed using template tags now that Stencil has become more powerful.
+	- **Note:** The `params` replacement will only be available starting from SwiftGen 5.0. We recommend that, for now, you update your templates to only use the `params.types` variable, and later simply rename it to `params`.
