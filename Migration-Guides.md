@@ -7,27 +7,27 @@ They will no longer be available after the next major release of SwiftGen 5.0.
 
 ### Colors ###
 
-- `enumName`: replaced by `param.enumName`, but the template should provide a default value.
+- `enumName`: replaced by `param.enumName`, and the template is now responsible for providing a default value.
 
 ### Fonts ###
 
-- `enumName`: replaced by `param.enumName`, but the template should provide a default value.
+- `enumName`: replaced by `param.enumName`, and the template is now responsible for providing a default value.
 
 ### Images ###
 
-- `enumName`: replaced by `param.enumName`, but the template should provide a default value.
+- `enumName`: replaced by `param.enumName`, and the template is now responsible for providing a default value.
 - `images`: replaced by `catalogs`, which is an array of structures for each asset catalog instead of a plain array of images.
 
 ### Storyboards ###
 
 - `extraImports`: replaced by `modules`.
-- `sceneEnumName`: replaced by `param.sceneEnumName`, but the template should provide a default value.
-- `segueEnumName`: replaced by `param.segueEnumName`, but the template should provide a default value.
+- `sceneEnumName`: replaced by `param.sceneEnumName`, and the template is now responsible for providing a default value.
+- `segueEnumName`: replaced by `param.segueEnumName`, and the template is now responsible for providing a default value.
 - `isBaseViewController`: removed. You can replace it with a test for `baseType == "ViewController"`.
 
 ### Strings ###
 
-- `enumName`: replaced by `param.enumName`, but the template should provide a default value.
+- `enumName`: replaced by `param.enumName`, and the template is now responsible for providing a default value.
 - `strings` and `structuredStrings`: `structuredStrings` will be renamed to `strings`.
 - for each `string`:
 	- `params` will become a simple array with just the types of each parameter (what used to be `params.types`).
