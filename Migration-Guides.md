@@ -7,7 +7,7 @@ They will no longer be available after the next major release of SwiftGen 5.0.
 
 ### Colors ###
 
-- `enumName`: replaced by `param.enumName`, and the template is now responsible for providing a default value.
+- `enumName`: replaced by `param.enumName`, and the template is now responsible for providing a default value.  - - `rgb` and `rgba` (for each color): can be composed from the other components.
 
 ### Fonts ###
 
@@ -21,15 +21,16 @@ They will no longer be available after the next major release of SwiftGen 5.0.
 ### Storyboards ###
 
 - `extraImports`: replaced by `modules`.
+- `isBaseViewController` (for each scene): removed. You can replace it with a test for `baseType == "ViewController"`.
 - `sceneEnumName`: replaced by `param.sceneEnumName`, and the template is now responsible for providing a default value.
 - `segueEnumName`: replaced by `param.segueEnumName`, and the template is now responsible for providing a default value.
-- `isBaseViewController`: removed. You can replace it with a test for `baseType == "ViewController"`.
 
 ### Strings ###
 
 - `enumName`: replaced by `param.enumName`, and the template is now responsible for providing a default value.
-- `strings` and `structuredStrings`: `structuredStrings` will be renamed to `strings`.
+- `strings` and `structuredStrings`: replaced by `tables` array, where each table has a structured `strings` property.
+- `tableName`: replaced by `tables` array, where each table has a `name` property.
 - for each `string`:
-	- `params` will become a simple array with just the types of each parameter (what used to be `params.types`).
-	- The other parameter arrays will disappear: `names`, `typednames`, `count`, `declarations` — they now can be reconstructed using template tags now that Stencil has become more powerful.
-	- **Note:** The `params` replacement will only be available starting from SwiftGen 5.0. We recommend that, for now, you update your templates to only use the `params.types` variable, and later simply rename it to `params`.
+	- `params` structure with the `names`, `typednames`, `types`, `count` and `declarations` arrays: removed.
+	- These have been replaced by `parameters` which is an array of types. The previous variables
+ can now be reconstructed using template tags now that Stencil has become more powerful.
