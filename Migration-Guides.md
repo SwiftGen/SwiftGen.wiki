@@ -7,7 +7,8 @@ They will no longer be available after the next major release of SwiftGen 5.0.
 
 ### Colors ###
 
-- `enumName`: replaced by `param.enumName`, and the template is now responsible for providing a default value.  - - `rgb` and `rgba` (for each color): can be composed from the other components.
+- `enumName`: replaced by `param.enumName`, and the template is now responsible for providing a default value.
+- `rgb` and `rgba` (for each color): can be composed from the other components.
 
 ### Fonts ###
 
