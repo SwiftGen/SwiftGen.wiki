@@ -33,5 +33,5 @@ They will no longer be available after the next major release of SwiftGen 5.0.
 - `tableName`: replaced by `tables` array, where each table has a `name` property.
 - for each `string`:
 	- `params` structure with the `names`, `typednames`, `types`, `count` and `declarations` arrays: removed.
-	- These have been replaced by `parameters` which is an array of types. The previous variables
+	- These have been replaced by `types` which is an array of types. The previous variables
  can now be reconstructed using template tags now that Stencil has become more powerful.
