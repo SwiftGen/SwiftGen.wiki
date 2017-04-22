@@ -13,6 +13,7 @@ They will no longer be available after the next major release of SwiftGen 5.0.
 ### Fonts ###
 
 - `enumName`: replaced by `param.enumName`, and the template is now responsible for providing a default value.
+- `fontName` (for each font): has been replaced by the `name` property.
 
 ### Images ###
 
