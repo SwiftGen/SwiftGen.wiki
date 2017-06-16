@@ -3,7 +3,7 @@ To use SwiftGen we recommend that you [[use a Script Build Phase|Integrate-Swift
 But as an alternative, you might be interested in watching a specific directory instead, and invoke `swiftgen` when files in this watched directory change.
 
 * That prevents you to have to trigger a build to make your constants up-to-date after adding new files or strings for example (supposing that you start the watcher every time you start developing on you project to start the watching and auto-update of your files, though)
-* This can also be super useful if you plan to create your own custom templates, as it will allow you to watch your template file and iterate to check what the generated code looks like very time you modify and save your template, allowing some trial-and-error mode until you reach exactly the desired output.
+* This can also be **super useful if you plan to create your own custom templates**, as it will allow you to watch your template file and iterate to check what the generated code looks like very time you modify and save your template, allowing some trial-and-error mode until you reach exactly the desired output.
 
 ---
 
