@@ -9,11 +9,17 @@ But as an alternative, you might be interested in watching a specific directory 
 
 If you're interested in such a solution, we recommend to use [kicker](https://github.com/alloy/kicker) which is a very handy and fully-configurable tool to watch files and folders and automatically execute custom commands and recipes when files are added, removed or modified.
 
-For example, to watch your Assets catalog folder and regenerate the constants for images every time your asset catalog is changed, you can use:
+## Examples
+
+### Watch an Assts catalog and regenerate constants every time it changed
+
+To watch your Assets catalog folder and regenerate the constants for images every time your asset catalog is changed, you can use:
 
 ```sh
 kicker -e "swiftgen images -t swift3 -o Generated/Images-Generated.swift /path/to/Images.xcassets" /path/to/your/Images.xcassets
 ```
+
+### Create a custom template and look at the generated code live as you edit and save it
 
 And if you're writing a custom template, you can use a command similar to the following to watch the template file you're writing and auto-regenerate the output using that same template every time you modify it:
 
