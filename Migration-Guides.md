@@ -11,7 +11,7 @@ All the migration guides for SwiftGen 5.0 are in the `Documentation/MigrationGui
 | [SwiftGen Main Migration Guide](https://github.com/SwiftGen/SwiftGen/blob/master/Documentation/MigrationGuide.md#swiftgen-50-migration-guide) | All users of SwiftGen | Changes in command line invocation and global changes overview |
 | [templates 2.0 Migration Guide](https://github.com/SwiftGen/templates/blob/master/Documentation/MigrationGuide.md#templates-20-migration-guide) | Users of SwiftGen's bundled templates (`-t <name>` option) | Some templates have been renamed/removed/merged |
 | [SwiftGenKit 2.0 Migration Guide](https://github.com/SwiftGen/SwiftGenKit/blob/master/Documentation/MigrationGuide.md#swiftgenkit-20-swiftgen-50) | Template writers | Changes in names of variables provided by SwiftGenKit to your templates |
-| [StencilSwiftKit](https://github.com/SwiftGen/StencilSwiftKit/blob/master/Documentation/MigrationGuide.md#stencilswiftkit-20-swiftgen-50) | Template writers | 2 small changes in Stencil filters |
+| [StencilSwiftKit 2.0 Migration Guide](https://github.com/SwiftGen/StencilSwiftKit/blob/master/Documentation/MigrationGuide.md#stencilswiftkit-20-swiftgen-50) | Template writers | 2 small changes in Stencil filters |
 
 ## Migrating from SwiftGen 4.x to SwiftGen 4.2 — in preparation for 5.0
 
