@@ -18,12 +18,12 @@ if which swiftgen >/dev/null; then
   swiftgen storyboards -t swift3 "$PROJECT_DIR" --output "$PROJECT_DIR/Constants/Storyboards.swift"
   swiftgen xcassets -t swift3 "$PROJECT_DIR/Assets.xcassets" --output "$PROJECT_DIR/Constants/Images.swift"
 else
-  echo "warning: SwiftGen not installed, download it from https://github.com/AliSoftware/SwiftGen"
+  echo "warning: SwiftGen not installed, download it from https://github.com/SwiftGen/SwiftGen"
 fi
 ```
 
 Of course that's just an example. Just put there the lines invoking swiftgen the same way you'd invoke it in your Terminal.
-In this script only `swiftgen storyboards` and `swiftgen images` are invoked but you can obviously add others and adjust the parameters and flags of those invocations to fit your needs.
+In this script only `swiftgen storyboards` and `swiftgen xcassets` are invoked but you can obviously add others and adjust the parameters and flags of those invocations to fit your needs.
 
 ### Fixing looping and/or cancelled build issues due to `IBDesignable`
 
