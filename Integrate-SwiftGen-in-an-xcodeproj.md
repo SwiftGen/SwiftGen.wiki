@@ -13,7 +13,7 @@ In short, it consists of these steps:
 
 Then name the script phase anyway you like, and copy/paste your script, which might look like this:
 
-```
+```sh
 if which swiftgen >/dev/null; then
   swiftgen storyboards -t swift3 "$PROJECT_DIR" --output "$PROJECT_DIR/Constants/Storyboards.swift"
   swiftgen xcassets -t swift3 "$PROJECT_DIR/Assets.xcassets" --output "$PROJECT_DIR/Constants/Images.swift"
