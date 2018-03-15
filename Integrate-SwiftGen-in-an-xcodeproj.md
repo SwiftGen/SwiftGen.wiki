@@ -27,7 +27,7 @@ Of course that's just an example. Just put there the lines invoking swiftgen the
 
 * In this script only `swiftgen storyboards` and `swiftgen xcassets` are invoked but you can obviously add others and adjust the parameters and flags of those invocations to fit your needs.
 * If you installed SwiftGen using CocoaPods, you're gonna replace `swiftgen` with `"$PODS_ROOT"/SwiftGen/bin/swiftgen`. If you installed SwiftGen by unzipping the `.zip` in a `SwiftGen` folder at the root of your project, you're gonna use `"$PROJECT_ROOT"/SwiftGen/bin/swiftgen`, etc. You get the idea
-* If you with your build phase to fail as a whole if one of the SwiftGen command fails, I suggest to use the `set -e` line. That's a Bash command to tell it to fail as soon as one of the commands fails, and without it the Build Phase exit code will be the exit code of the last command and thus your Script Build Phase might pass even if one of the command fails as long as the last one passes. Better detect an execution error and make your build fail soon to fix it ASAP instead of missing a problem in your configuration :wink:
+* If you wish your build phase to fail as a whole if one of the SwiftGen command fails, I suggest to use the `set -e` line. That's a Bash command to tell it to fail as soon as one of the commands fails, and without it the Build Phase exit code will be the exit code of the last command and thus your Script Build Phase might pass even if one of the command fails as long as the last one passes. Better detect an execution error and make your build fail soon to fix it ASAP instead of missing a problem in your configuration :wink:
 
 ### Fixing looping and/or cancelled build issues due to `IBDesignable`
 
