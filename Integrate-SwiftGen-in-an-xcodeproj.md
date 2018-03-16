@@ -30,7 +30,6 @@ Or like this if you downloaded SwiftGen via the ZIP installation method and unzi
 Or could look like this if you installed `swiftgen` system-wide with homebrew (adding some security in case your coworkers didn't install SwiftGen on their machine)
 ```sh
 if which swiftgen >/dev/null; then
-  set -e
   swiftgen
 else
   echo "warning: SwiftGen not installed, download it from https://github.com/SwiftGen/SwiftGen"
