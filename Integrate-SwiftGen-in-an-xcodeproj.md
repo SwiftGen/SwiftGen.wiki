@@ -18,7 +18,7 @@ Then name the script phase anyway you like, and write the script invoking SwiftG
 For example, your Script Build Phase should look like this if you integrated SwiftGen via CocoaPods:
 
 ```sh
-"$PODS_ROOT"/SwiftGen/bin/swiftgen`
+"$PODS_ROOT"/SwiftGen/bin/swiftgen
 ```
 
 Or like this if you downloaded SwiftGen via the ZIP installation method and unzipped it at the root of your repository:
