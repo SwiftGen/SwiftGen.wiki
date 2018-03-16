@@ -11,23 +11,37 @@ In short, it consists of these steps:
 * Go in the "Build Phases" tab
 * Click on the "+" button on the upper left corner and choose "New Run Script Phase"
 
-Then name the script phase anyway you like, and copy/paste your script, which might look like this:
+Then name the script phase anyway you like, and write the script invoking SwiftGen the same way you'd invoke it from the Terminal.
 
+---
+
+For example, your Script Build Phase should look like this if you integrated SwiftGen via CocoaPods:
+
+```sh
+"$PODS_ROOT"/SwiftGen/bin/swiftgen`
+```
+
+Or like this if you downloaded SwiftGen via the ZIP installation method and unzipped it at the root of your repository:
+
+```sh
+"$PROJECT_ROOT"/SwiftGen/bin/swiftgen
+```
+
+Or could look like this if you installed `swiftgen` system-wide with homebrew (adding some security in case your coworkers didn't install SwiftGen on their machine)
 ```sh
 if which swiftgen >/dev/null; then
   set -e
-  swiftgen storyboards -t swift3 "$PROJECT_DIR" --output "$PROJECT_DIR/Constants/Storyboards.swift"
-  swiftgen xcassets -t swift3 "$PROJECT_DIR/Assets.xcassets" --output "$PROJECT_DIR/Constants/Images.swift"
+  swiftgen
 else
   echo "warning: SwiftGen not installed, download it from https://github.com/SwiftGen/SwiftGen"
 fi
 ```
 
-Of course that's just an example. Just put there the lines invoking swiftgen the same way you'd invoke it in your Terminal:
+---
 
-* In this script only `swiftgen storyboards` and `swiftgen xcassets` are invoked but you can obviously add others and adjust the parameters and flags of those invocations to fit your needs.
-* If you installed SwiftGen using CocoaPods, you're gonna replace `swiftgen` with `"$PODS_ROOT"/SwiftGen/bin/swiftgen`. If you installed SwiftGen by unzipping the `.zip` in a `SwiftGen` folder at the root of your project, you're gonna use `"$PROJECT_ROOT"/SwiftGen/bin/swiftgen`, etc. You get the idea
-* If you wish your build phase to fail as a whole if one of the SwiftGen command fails, I suggest to use the `set -e` line. That's a Bash command to tell it to fail as soon as one of the commands fails, and without it the Build Phase exit code will be the exit code of the last command and thus your Script Build Phase might pass even if one of the command fails as long as the last one passes. Better detect an execution error and make your build fail soon to fix it ASAP instead of missing a problem in your configuration :wink:
+Note: Those script phase examples above all assume that you're [using a `swiftgen.yml` config file](https://github.com/SwiftGen/SwiftGen/blob/master/Documentation/ConfigFile.md) to configure which SwiftGen subcommand (`strings`, `fonts`, …) to run, the templates to use, etc
+
+> Tip: If you don't use a `swiftgen.yml` config file, first I'd strongly suggest you to use one :wink: but if you still want to invoke SwiftGen multiple times, one subcommand at a time, I'd suggest to use `/bin/sh -e` (so add the `-e` flag) in the "Shell" field of your Build Phase, so that the build phase will fail as soon as one of the SwiftGen subcommands fails. Otherwise your Build Phase's exit code will only reflect the exit code of the last command of the script, so your Build Phase could be considered to pass even if one of the command except the last failed.
 
 ### Fixing looping and/or cancelled build issues due to `IBDesignable`
 
