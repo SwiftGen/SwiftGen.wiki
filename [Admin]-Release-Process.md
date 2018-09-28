@@ -2,9 +2,10 @@
 
 ## Update the version of SwiftGen
 
-* Make sure the `CHANGELOG` is up-to-date
-* Update `GenumKit.podspec` and `SwiftGen.podspec` to specify the latest version number
-* Run `bundle exec pod update` on the project so it updates the `GenumKit.framework`'s version with the one specified in the `GenumKit.podspec` file
+* Make sure the `CHANGELOG` is up-to-date and tagged with the version number.
+* Run `bundle exec rake changelog:links` to add links to the dependencies Changelogs.
+* Update `SwiftGenKit.podspec` and `SwiftGen.podspec` to specify the latest version number
+* Update the version numbers in `Sources/SwiftGen/Info.plist` and `Sources/SwiftGenKit/Info.plist`
 * Commit, tag and push these changes
 
 ## Publish a new release
