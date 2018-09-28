@@ -4,9 +4,9 @@
 
 * Make sure the `CHANGELOG` is up-to-date and tagged with the version number.
 * Run `bundle exec rake changelog:links` to add links to the dependencies Changelogs.
-* Update `SwiftGenKit.podspec` and `SwiftGen.podspec` to specify the latest version number
+* Update `SwiftGenKit.podspec` and `SwiftGen.podspec` to specify the latest version number.
 * Update the version numbers in `Sources/SwiftGen/Info.plist` and `Sources/SwiftGenKit/Info.plist`
-* Commit, tag and push these changes
+* Commit, tag and push these changes.
 
 ## Publish a new release
 
