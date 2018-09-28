@@ -1,9 +1,6 @@
-Welcome to the SwiftGen wiki!
+This wiki is mainly intended for either Admin documentation only, or for very temporary documentation.  
+It's not intended for end user documentations anymore, as we found that it's not really discoverable; so instead we've moved all our documentation in markdown files inside the repository.
 
-Here are some help topics about using SwiftGen
+---
 
-* [[Some suggestions to integrate SwiftGen in your CI|Continuous-Integration]]
-* [[How to integrate SwiftGen as an automated step in your Xcode project|Integrate-SwiftGen-in-an-xcodeproj]]
-* [[Enforce the use of SwiftGen-generated constants via SwiftLint|swiftlint-rules-for-swiftgen]]
-* [[Auto-execute SwiftGen when a watched folder changes|watch-a-folder]]
-* [[Migration Guides|migration-guides]]
+Instead, don't hesitate to [take a look at the Documentation folder in the SwiftGen repo](https://github.com/SwiftGen/SwiftGen/tree/master/Documentation) to get help about a lot of topics related to SwiftGen!
