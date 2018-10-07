@@ -13,7 +13,7 @@
 
  - Create a PR to merge `release/*` into `master`
  - Review it (we could actually point the PR first to `develop`, review it, then change the target branch to `master` after that, but if you do so, make sure to re-trigger the CI after the target branch change)
- - Once it's all green and Danger is happy, merge the PR _without deleting the branch, indeed_
+ - Once it's all green and Danger is happy, merge the PR _without deleting the branch_
  - Publish the release (see below)
 
 ## Publish a new release
