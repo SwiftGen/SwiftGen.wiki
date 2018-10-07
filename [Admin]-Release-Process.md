@@ -18,7 +18,7 @@
 
 ## Publish a new release
 
- - Run `git checkout master && git pull` on your mac to fetch the latest code merged by the release/* PR
+ - Run `git checkout master && git pull` on your mac to fetch the latest code merged by the `release/*` PR
  - run `bundle exec rake release:new` to do the release from what has just been merged on master
 
 `rake release:new` will release to GitHub, CocoaPods and Homebrew.
