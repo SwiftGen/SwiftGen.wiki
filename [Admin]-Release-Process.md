@@ -11,15 +11,15 @@
 
 ## Pull Request
 
- - Create a PR to merge `release/*` into `master`
- - Review it (we could actually point the PR first to `develop`, review it, then change the target branch to `master` after that, but if you do so, make sure to re-trigger the CI after the target branch change)
+ - Create a PR to merge `release/*` into `stable`
+ - Review it (we could actually point the PR first to `develop`, review it, then change the target branch to `stable` after that, but if you do so, make sure to re-trigger the CI after the target branch change)
  - Once it's all green and Danger is happy, merge the PR _without deleting the branch_
  - Publish the release (see below)
 
 ## Publish a new release
 
- - Run `git checkout master && git pull` on your mac to fetch the latest code merged by the `release/*` PR
- - run `bundle exec rake release:new` to do the release from what has just been merged on master
+ - Run `git checkout stable && git pull` on your mac to fetch the latest code merged by the `release/*` PR
+ - run `bundle exec rake release:new` to do the release from what has just been merged on `stable`
 
 `rake release:new` will release to GitHub, CocoaPods and Homebrew.
 
