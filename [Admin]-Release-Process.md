@@ -13,7 +13,7 @@
 
  - Create a PR to merge `release/*` into `stable`
  - Review it (we could actually point the PR first to `develop`, review it, then change the target branch to `stable` after that, but if you do so, make sure to re-trigger the CI after the target branch change)
- - Once it's all green and Danger is happy, merge the PR _without deleting the branch_
+ - Once it's all green and Danger is happy, merge the PR and delete the branch
  - Publish the release (see below)
 
 ## Publish a new release
@@ -39,5 +39,5 @@ _Note: If one of the command fails, you can restart a release to GitHub, CocoaPo
 
 Once the release is done on GitHub + CocoaPods + Homebrew:
 
- - merge `release/*` into develop (then you can delete the `release/*` branch)
+ - merge `stable` back into `develop`
  - run `bundle exec rake changelog:reset` on `develop`
