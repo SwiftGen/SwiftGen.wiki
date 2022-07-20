@@ -28,7 +28,7 @@ _You'll need a file called `.apitoken` at the root of the directory containing y
 This task will:
 
 * run `release:check_versions`, which checks that all versions in podspecs and CHANGELOG match
-* run `release:tests`, to run the unit tests
+* run `spm:test`, to run the unit tests
 * run `release:github`, to create a ZIP with the precompiled binary and upload it to attach to a new GitHub release
 * run `release:cocoapods`, to push `SwiftGen.podspec` on CocoaPods's trunk
 * run `release:homebrew`, to push a new Homebrew release branch and prepare a Pull Request to submit it
